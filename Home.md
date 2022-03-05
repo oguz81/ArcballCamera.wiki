@@ -1,4 +1,4 @@
-This is an arcball camera application builded with OpenGL and C++. OpenGL version 3.30
+This is an arcball camera application built with OpenGL and C++. OpenGL version 3.30
 
 We used quaternions to make it.
 
